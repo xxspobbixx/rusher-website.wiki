@@ -5,9 +5,11 @@ Gaming, Coding & Streaming Community in PHP, MySQL, CSS & JS
 Live-Seite: https://forum.rusher2510.de/
 Releases: https://github.com/xxspobbixx/rusher-website/releases
 
-## Aktuelle Version: v7.0
+## Aktuelle Version: v7.2
 
-v7.0 ist das große Super-Update: Punkte-Shop, Haustiere, Glücksrad, 12 Mini-Spiele, Badges und Login-Streak, dazu Stories (24h), Onboarding, tägliche Aufgaben, 6 Reaktionen, anonymes Posten, Forum-Voting, LFG-Board, Clips, Umfragen, Wettbewerbe, Changelog und Private Chats mit Chat-Leiste.
+v7.2 ist ein Design-Neubau 1:1 nach dem Look von test.srv-src.de (Primetime Network): helles Lavendel-Weiß als Standard-Theme, weiße Karten, Verlauf Violett→Blau→Türkis. Das Profil ist komplett neu gebaut – ohne Statistik-Grid, mit Details-Karte, Cover und Avatar mit Verlauf-Ring. Dazu alle Design-Fixes aus v7.1: echte Chat-Blasen, dunkle Chat-Panels, Emoji-Picker, reparierter Shoutbox-Kanalfilter und „Mehr laden" in der Shoutbox.
+
+v7.0 war das große Super-Update: Punkte-Shop, Haustiere, Glücksrad, 12 Mini-Spiele, Badges und Login-Streak, dazu Stories (24h), Onboarding, tägliche Aufgaben, 6 Reaktionen, anonymes Posten, Forum-Voting, LFG-Board, Clips, Umfragen, Wettbewerbe, Changelog und Private Chats mit Chat-Leiste.
 
 ## Installation
 
@@ -24,6 +26,8 @@ Voraussetzungen: PHP 8, MySQL, php-zip und php-curl.
 Manuell: ZIP entpacken, Dateien drüber kopieren, `install/?repair=1` aufrufen.
 
 Ab v6.6 über den Update-Manager: Admin-Panel → System → Update. Dort wird ein verfügbares GitHub-Release angezeigt, ein Backup kann mit einem Button angelegt werden und das Update installiert sich mit einem Button – ab v6.9 mit einem Klick und Fortschrittsanzeige. Es wird kein GitHub-Token benötigt, das Repo ist öffentlich. Der Updater lädt das Release-ZIP, bei Netzwerkproblemen mit dem GitHub-Host versucht er den Download über codeload.github.com.
+
+Beim Update auf v7.2 wechselt das Theme automatisch auf das helle Primetime-Theme, falls noch Discord Night als Standard eingestellt war. Discord Night bleibt als alternatives Theme im Theme-Manager.
 
 ## Funktionen im Überblick
 
