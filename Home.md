@@ -5,7 +5,9 @@ Gaming, Coding & Streaming Community in PHP, MySQL, CSS & JS
 Live-Seite: https://forum.rusher2510.de/
 Releases: https://github.com/xxspobbixx/rusher-website/releases
 
-## Aktuelle Version: v8.6.0
+## Aktuelle Version: v8.7.0
+
+v8.7.0 bringt **101 Badges** (74 neue verdienbare) in 13 Kategorien mit Stufen Bronze/Silber/Gold/Diamant, Fortschritt und Punkte-Belohnung, automatischer Vergabe und Benachrichtigung. Im Profil wie bei Discord: Badge-Zeile neben dem Namen, bis zu 5 Showcase-Badges, neue **Inventar-Seite** zum An-/Ablegen von Shop-Items, Geschenken und Verlauf. Dazu 23 neue **Profil-Shop-Items**: Hintergründe, Banner-Effekte, animierte Rahmen, Namens-Effekte, Profil-Themes, Chat-Bubbles, Wall-Rahmen, Badge-Slots und Partikel.
 
 v8.6.0 baut den **Punkte-Shop** neu: Guthaben und Level/XP-Fortschritt oben, Filter (Alle, Rahmen, Titel, Booster, Effekte, Bundles) mit Suche und Sortierung, Item-Karten mit Vorschau und Seltenheits-Farben (Grau, Blau, Lila, Gold), Kaufen und Verschenken per Mitglieder-Suche, Bundles, tägliches Gratis-Item, beliebte und neue Items, aktive Booster und „So verdienst du Punkte". Bei aktivem Weihnachts-Theme gibt es zusätzlich eine dezente Weihnachts-Sektion im Shop.
 
