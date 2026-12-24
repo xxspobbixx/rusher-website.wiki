@@ -5,7 +5,10 @@ Gaming, Coding & Streaming Community in PHP, MySQL, CSS & JS
 Live-Seite: https://forum.rusher2510.de/
 Releases: https://github.com/xxspobbixx/rusher-website/releases
 
-## Aktuelle Version: v9.1.0
+## Aktuelle Version: v9.2.0
+v9.2.0 Forum komplett: Anpinnen, Archiv nur Team.
+
+
 v9.1.0 repariert den **Galerie-Viewer** (Pfeile, Zähler, Thumbnails, Swipe, AJAX-Kommentare, Likes, Melden) und baut das **Forum** groß aus (Schließen/Wiederöffnen, Archivieren, Anpinnen, Verschieben, Gelöst, Lesezeichen, Reaktionen, Tags, Suche). Diagnose 647/647, 140 Tabellen. Update im Admin, Demo nicht anhaken, Hard Reload.
 
 
@@ -54,3 +57,12 @@ Admin: modernes Admin-Panel mit Statistik, Mitgliederverwaltung mit Gruppen und 
 - 2FA (TOTP) für Admin (empfohlen, bitte einrichten) und optional für Mitglieder, Login-Sperre nach Fehlversuchen, CSRF-Schutz, XSS-Escaping.
 - Demo-Logins aus der README nach der ersten Anmeldung ändern und Demo-Mitglieder auf einer Live-Seite entfernen.
 - SQL-Backups enthalten Passwort-Hashes – sicher aufbewahren.
+
+
+## v9.2.0 – Forum komplett: Anpinnen, Archiv nur Team + 18 Funktionen
+
+- Anpinnen-UI; Hilfe-Themen sind angepinnt (live geprüft: 6 angepinnte Themen in „Hilfe & Support“).
+- Archiv nur für Admin/Mod (Team).
+- 18 Funktionen: Schließen/Verschieben, Zusammenführen/Aufteilen, Umfragen, Verlauf, Erwähnungen, Entwürfe, Anhänge, Code, Spoiler, Frage-Labels, Moderations-Warteschlange, Warnungen, Kategorie-Rechte, Präfixe, Ähnliche Themen, Teilen, QR-Code, Lesestatistik oben.
+- Diagnose: 147 Tabellen; live nach Update 687/687 OK, v9.2.0-Prüfungen 29/29.
+- Update ohne Demo-Daten, danach Hard Reload. Release: https://github.com/xxspobbixx/rusher-website/releases/tag/v9.2.0 mit `rusher-website-v9.2.0.zip` als Latest.
