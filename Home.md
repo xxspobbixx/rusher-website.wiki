@@ -3,9 +3,9 @@
 Gaming, Coding & Streaming Community in PHP, MySQL, CSS & JS
 
 Live-Seite: https://forum.rusher2510.de/
-Releases: https://github.com/xxspobbixx/rusher-website/releases
+Releases:https://github.com/xxspobbixx/rusher-website/releases
 
-## Aktuelle Version: v9.2.0
+## Aktuelle Version: v9.2.1
 v9.2.0 Forum komplett: Anpinnen, Archiv nur Team.
 
 
@@ -66,3 +66,9 @@ Admin: modernes Admin-Panel mit Statistik, Mitgliederverwaltung mit Gruppen und 
 - 18 Funktionen: Schließen/Verschieben, Zusammenführen/Aufteilen, Umfragen, Verlauf, Erwähnungen, Entwürfe, Anhänge, Code, Spoiler, Frage-Labels, Moderations-Warteschlange, Warnungen, Kategorie-Rechte, Präfixe, Ähnliche Themen, Teilen, QR-Code, Lesestatistik oben.
 - Diagnose: 147 Tabellen; live nach Update 687/687 OK, v9.2.0-Prüfungen 29/29.
 - Update ohne Demo-Daten, danach Hard Reload. Release: https://github.com/xxspobbixx/rusher-website/releases/tag/v9.2.0 mit `rusher-website-v9.2.0.zip` als Latest.
+
+## v9.2.1 – Gruppen-Erwähnungen nur für Team + Forum-Fixes
+- Gruppen-Erwähnungen `@Mitglied`, `@Team` und `@Alle` nur für Admin/Mod, mit Benachrichtigungen, Bestätigungsdialog (Confirm) und Rate-Limit. Autovervollständigung zeigt Empfängeranzahl (live geprüft: `@Team` – 3 Mitglieder; nicht gepostet).
+- Umfrage-Fix (Poll-UI), Moderationskarte im Thema mit Anpinnen/Verschieben/Archivieren/Zusammenführen/Aufteilen (live als Rusher2510 auf Hilfe-Thema sichtbar), Markdown-Code, Entwürfe, Test-Themen bereinigt.
+- Diagnose live nach Update: 699/699 OK, 148/148 Tabellen, v9.2.1-Prüfungen 11/11. Update ohne Demo-Daten, danach Hard Reload.
+- Release: https://github.com/xxspobbixx/rusher-website/releases/tag/v9.2.1 (Asset `rusher-website-v9.2.1.zip`)
