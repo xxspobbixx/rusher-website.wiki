@@ -5,7 +5,11 @@ Gaming, Coding & Streaming Community in PHP, MySQL, CSS & JS
 Live-Seite: https://forum.rusher2510.de/
 Releases: https://github.com/xxspobbixx/rusher-website/releases
 
-## Aktuelle Version: v9.0.0
+## Aktuelle Version: v9.1.0
+v9.1.0 repariert den **Galerie-Viewer** (Pfeile, Zähler, Thumbnails, Swipe, AJAX-Kommentare, Likes, Melden) und baut das **Forum** groß aus (Schließen/Wiederöffnen, Archivieren, Anpinnen, Verschieben, Gelöst, Lesezeichen, Reaktionen, Tags, Suche). Diagnose 647/647, 140 Tabellen. Update im Admin, Demo nicht anhaken, Hard Reload.
+
+
+
 
 v9.0.0 bringt **SMTP im Admin mit Testversand und Verwaltung unbestätigter Accounts**, **Admin-2FA-Status mit optionaler Erzwingung (standardmäßig aus)**, **automatische Backups mit Zeitplan und Wiederherstellung**, eine **Stream-Karte**, im **Chat** angepinnte Nachrichten, Bearbeiten, Zitate und Reaktionen, **Profil-Tabs**, **6 neue Themes** (Neon Arcade, Pixel Quest, Community Hub, Creator Blog, Cyberpunk Overdrive, Streamer Nature – Christmas bleibt aktiv), eine **Länder-/VPN-Sperre (standardmäßig aus) mit Länder-Banner** sowie **Wall-Likes per AJAX mit Live-Zähler**. Diagnose: 137 Tabellen, 631/631. Update über Admin → System → Update, keine Demo-Daten, danach Hard Reload; anschließend richtet Florian SMTP, Admin-2FA und den Backup-Cron ein.
 
