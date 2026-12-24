@@ -5,11 +5,15 @@ Gaming, Coding & Streaming Community in PHP, MySQL, CSS & JS
 Live-Seite: https://forum.rusher2510.de/
 Releases: https://github.com/xxspobbixx/rusher-website/releases
 
-## Aktuelle Version: v7.2
+## Aktuelle Version: v8.6.0
 
-v7.2 ist ein Design-Neubau 1:1 nach dem Look von test.srv-src.de (Primetime Network): helles Lavendel-Weiß als Standard-Theme, weiße Karten, Verlauf Violett→Blau→Türkis. Das Profil ist komplett neu gebaut – ohne Statistik-Grid, mit Details-Karte, Cover und Avatar mit Verlauf-Ring. Dazu alle Design-Fixes aus v7.1: echte Chat-Blasen, dunkle Chat-Panels, Emoji-Picker, reparierter Shoutbox-Kanalfilter und „Mehr laden" in der Shoutbox.
+v8.6.0 baut den **Punkte-Shop** neu: Guthaben und Level/XP-Fortschritt oben, Filter (Alle, Rahmen, Titel, Booster, Effekte, Bundles) mit Suche und Sortierung, Item-Karten mit Vorschau und Seltenheits-Farben (Grau, Blau, Lila, Gold), Kaufen und Verschenken per Mitglieder-Suche, Bundles, tägliches Gratis-Item, beliebte und neue Items, aktive Booster und „So verdienst du Punkte". Bei aktivem Weihnachts-Theme gibt es zusätzlich eine dezente Weihnachts-Sektion im Shop.
 
-v7.0 war das große Super-Update: Punkte-Shop, Haustiere, Glücksrad, 12 Mini-Spiele, Badges und Login-Streak, dazu Stories (24h), Onboarding, tägliche Aufgaben, 6 Reaktionen, anonymes Posten, Forum-Voting, LFG-Board, Clips, Umfragen, Wettbewerbe, Changelog und Private Chats mit Chat-Leiste.
+v8.5.0 hat die **Startseite** neu gestaltet: Minecraft-Server- und Discord-Status-Karten ganz oben, Hero „Hey, ich bin rusher2510.", Community-Wall-Vorschau nur für Mitglieder (Gäste sehen einen Teaser), neueste Projekte und Artikel, Event-Countdown, Community-Zahlen, Top 5 der Woche und eigene Level/XP/Quest-Übersicht. Jeder Bereich ist im Admin abschaltbar.
+
+v8.4.0 hat das **Weihnachts-Theme** modernisiert (Tannengrün/Rot/Gold, Girlande, Merry-Christmas-Schriftzug, Schneefall abschaltbar) und aktiviert. Zurück zum normalen Design: Admin → System → Themes → Primetime aktivieren.
+
+Davor kamen u. a.: Clips-Feed im TikTok-Stil mit Video-Stories (v8.3), standardisierte Melde-Gründe mit Admin-Aktionskarten (v8.3.1), Wall-Autoload und Quests-&-Rangliste-Seite (v8.2), Chat-Bridges zu Discord/Telegram (v8.2.0), neues Chat-System mit Chat-Leiste und Chat-Seite (v8.1), Dark Mode und Discord-Profile (v8.0), Store für Downloads und Menu Manager (v7.9), Captcha-Auswahl bei der Registrierung (v7.7) und E-Mail-Bestätigung (v7.6).
 
 ## Installation
 
@@ -23,20 +27,18 @@ Voraussetzungen: PHP 8, MySQL, php-zip und php-curl.
 
 ## Update
 
-Manuell: ZIP entpacken, Dateien drüber kopieren, `install/?repair=1` aufrufen.
+Ein-Klick über den Update-Manager: Admin-Panel → System → Update. Ein verfügbares GitHub-Release wird angezeigt, vor der Installation wird automatisch ein Backup angelegt. Es wird kein GitHub-Token benötigt, das Repo ist öffentlich.
 
-Ab v6.6 über den Update-Manager: Admin-Panel → System → Update. Dort wird ein verfügbares GitHub-Release angezeigt, ein Backup kann mit einem Button angelegt werden und das Update installiert sich mit einem Button – ab v6.9 mit einem Klick und Fortschrittsanzeige. Es wird kein GitHub-Token benötigt, das Repo ist öffentlich. Der Updater lädt das Release-ZIP, bei Netzwerkproblemen mit dem GitHub-Host versucht er den Download über codeload.github.com.
-
-Beim Update auf v7.2 wechselt das Theme automatisch auf das helle Primetime-Theme, falls noch Discord Night als Standard eingestellt war. Discord Night bleibt als alternatives Theme im Theme-Manager.
+Manuell: ZIP entpacken, Dateien drüber kopieren (eigene `includes/config.php` nicht überschreiben), `install/?repair=1` aufrufen. Danach hart neu laden (Strg+F5).
 
 ## Funktionen im Überblick
 
-Mitglieder: Registrierung/Login, Profile mit Cover, Farbe, Song und Signatur, Wall mit Stories, Reaktionen und Kommentaren, Freunde, Squad und LFG-Board, Shoutbox, Forum, Events und Giveaways, private Nachrichten und Gruppen-Chats mit Chat-Leiste, Punkte mit Leveln und Shop, Haustiere, Glücksrad, Mini-Spiele, Badges, Umfragen, Wettbewerbe, Clips.
+Mitglieder: Registrierung mit E-Mail-Bestätigung und Captcha-Auswahl, Discord-Profile mit Banner und Rahmen, Community Wall mit Stories (Bild/Video), Reaktionen und Autoload, Clips-Feed, Forum, Events, Chat mit Räumen, Sprachnachrichten, GIFs und Bridges zu Discord/Telegram, Punkte mit Leveln, Quests, Rangliste und Punkte-Shop mit Bundles und Tages-Gratis, Haustiere, Glücksrad, Mini-Spiele, Badges, Store für Downloads. Mitglieder-Inhalte sind nur eingeloggt sichtbar.
 
-Admin: modernes Admin-Panel mit Statistik, Mitgliederverwaltung mit Gruppen und Berechtigungen, Moderations-Queue, Diagnose-Selbsttest, Sicherheits-Checkliste, Feature-Schalter, Plugin-System, Theme-Manager (ein Theme aktiv, eigene Themes als ZIP hochladbar), Update-Manager, Export und Backup, Wartungsmodus, Ankündigungen.
+Admin: modernes Admin-Panel mit Statistik, Mitgliederverwaltung mit Gruppen und Berechtigungen, Moderations-Queue mit Melde-Gründen und Direkt-Aktionen, Diagnose-Selbsttest, Plugin Manager mit Ein-Klick-Updates, Theme-Manager (ein Theme aktiv, eigene Themes als ZIP hochladbar), Menu Manager, Update-Manager, Export und Backup, Wartungsmodus, Ankündigungen.
 
 ## Sicherheit
 
-- 2FA (TOTP) für Admin (empfohlen, bitte nach dem Update einrichten) und optional für Mitglieder, Login-Sperre nach 5 Fehlversuchen, Sessions und Login-Verlauf, Audit-Log.
+- 2FA (TOTP) für Admin (empfohlen, bitte einrichten) und optional für Mitglieder, Login-Sperre nach Fehlversuchen, Sessions und Login-Verlauf, Audit-Log.
 - Demo-Logins aus der README nach der ersten Anmeldung ändern und Demo-Mitglieder auf einer Live-Seite löschen, wenn sie nicht gebraucht werden.
 - SQL-Backups enthalten Passwort-Hashes – sicher aufbewahren.
