@@ -5,7 +5,9 @@ Gaming, Coding & Streaming Community in PHP, MySQL, CSS & JS
 Live-Seite: https://forum.rusher2510.de/
 Releases: https://github.com/xxspobbixx/rusher-website/releases
 
-## Aktuelle Version: v8.7.0
+## Aktuelle Version: v8.8.0
+
+v8.8.0 macht den **Punkte-Shop wie Discords Profil-Shop**: Tabs Start, Avatar-Dekorationen, Profil-Effekte, Namensschilder, Bundles und Saison/Limitiert, Featured-Banner mit Countdown und Kollektionen Weihnachten, Galaxie, Neon, Natur und Gaming. 32 neue Items, Live-Vorschau zum Anprobieren am eigenen Profil, Wunschliste und limitierte Items. Angelegte Dekorationen, Effekte und Namensschilder sind in Profil, Wall, Chat und Mitgliederliste sichtbar.
 
 v8.7.0 bringt **101 Badges** (74 neue verdienbare) in 13 Kategorien mit Stufen Bronze/Silber/Gold/Diamant, Fortschritt und Punkte-Belohnung, automatischer Vergabe und Benachrichtigung. Im Profil wie bei Discord: Badge-Zeile neben dem Namen, bis zu 5 Showcase-Badges, neue **Inventar-Seite** zum An-/Ablegen von Shop-Items, Geschenken und Verlauf. Dazu 23 neue **Profil-Shop-Items**: Hintergründe, Banner-Effekte, animierte Rahmen, Namens-Effekte, Profil-Themes, Chat-Bubbles, Wall-Rahmen, Badge-Slots und Partikel.
 
